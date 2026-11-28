@@ -1,10 +1,10 @@
 <?xml version="1.0"?>
 <info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
     <id>imageconverter</id>
-    <name>HEIC/HEIF Image Converter</name>
+    <name>Image Converter</name>
     <summary>Converts your images to different formats</summary>
     <description><![CDATA[
-# HEIC/HEIF Image Converter
+# Image Converter
 
 Convert images to other formats with the power of ImageMagick and the PHP Imagick extension.
 
@@ -18,7 +18,7 @@ Convert images to other formats with the power of ImageMagick and the PHP Imagic
 > Requires ImageMagick with support for your desired formats and the PHP Imagick extension enabled. 
 Check the GitHub project for setup details and compatibility notes.
 ]]></description>
-    <version>3.0.1</version>
+    <version>3.0.2</version>
     <licence>agpl</licence>
     <author mail="major-mayer@t-online.de" homepage="http://example.com">major-mayer</author>
     <namespace>ImageConverter</namespace>
